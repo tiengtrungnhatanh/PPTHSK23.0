@@ -1,0 +1,16 @@
+ĐƯA BỘ HSK2 LÊN GITHUB PAGES (dùng ứng dụng GitHub Desktop)
+
+1. Giải nén file zip này, được thư mục "hsk2-15-diem".
+2. Mở GitHub Desktop > File > New Repository.
+   Name: hsk2   (chọn chỗ lưu) > Create Repository.
+3. Bấm "Show in Finder". Chép TẤT CẢ những gì nằm TRONG thư mục "hsk2-15-diem"
+   (index.html, shared, bai01 ... bai15) vào thư mục "hsk2" vừa mở.
+   index.html phải nằm ngay ngoài cùng, không nằm trong thư mục con.
+4. Quay lại GitHub Desktop: ô Summary gõ "bai giang HSK2" > Commit to main.
+5. Bấm "Publish repository", BỎ chọn "Keep this code private" > Publish.
+6. Vào trang repo trên github.com > Settings > Pages >
+   Source: Deploy from a branch; Branch: main, thư mục / (root) > Save.
+7. Đợi vài phút. Địa chỉ bài giảng:  https://TÊN-TÀI-KHOẢN.github.io/hsk2/
+
+KHÔNG kéo thả trên trang web github.com: mỗi lần chỉ nhận 100 tệp, bộ này có hơn 2.400 tệp.
+LƯU Ý: repo công khai thì ai cũng xem và tải được âm thanh, video, hình trong bài.

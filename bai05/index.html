@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HSK2 Bài 5 · 第一次去中国朋友家 · 长城</title>
+<link rel="icon" href="../shared/img/gau/chao.png">
+<link rel="stylesheet" href="../shared/style.css">
+<link rel="stylesheet" href="../shared/fix.css">
+</head>
+<body>
+<div id="stage">
+  <div id="car" aria-hidden="true"></div>
+  <header id="top">
+    <span class="badge" id="badge"></span>
+    <span class="lname" id="lname"></span>
+    <nav id="route" aria-label="Các điểm tham quan"></nav>
+    <button class="chip" id="mapBtn"></button>
+    <span class="chip" id="stars"></span>
+  </header>
+  <main id="slide"></main>
+  <footer id="floor">
+    <img id="brand" src="../shared/img/logo.png" alt="Nhật Anh Chinese">
+    <div id="contact"></div>
+    <div id="nav">
+      <button id="sfxBtn" aria-label="Bật tắt âm thanh hiệu ứng" title="Âm thanh hiệu ứng"></button>
+      <button id="prevBtn" aria-label="Trang trước"></button>
+      <span id="count"></span>
+      <button id="nextBtn" aria-label="Trang sau"></button>
+      <button id="fsBtn" aria-label="Toàn màn hình"></button>
+    </div>
+  </footer>
+  <div id="map" hidden>
+    <div class="sheet">
+      <div class="row"><b style="font-size:28px">Bản đồ hành trình · bấm vào điểm để đến thẳng</b><button class="btn" id="mapClose" style="margin-left:auto">Đóng</button></div>
+      <div class="lines"></div>
+    </div>
+  </div>
+</div>
+<script src="../shared/icons.js"></script>
+<script src="data.js"></script>
+<script src="cach-nho.js"></script>
+<script src="../shared/app.js"></script>
+<script src="../shared/pinyin.js"></script>
+<script src="../shared/dich.js"></script>
+<script src="../shared/fix.js"></script>
+</body>
+</html>
